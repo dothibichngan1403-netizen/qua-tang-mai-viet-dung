@@ -1,0 +1,9 @@
+_raw_backup/
+enhance_images.py
+data_profile.json
+image_meta.json
+*.tmp
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
